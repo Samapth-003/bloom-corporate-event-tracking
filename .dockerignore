@@ -1,0 +1,6 @@
+*
+!requirements.txt
+!bloom_corporate_event_tracking/
+!bloom_corporate_event_tracking/**
+**/__pycache__/
+**/*.pyc
